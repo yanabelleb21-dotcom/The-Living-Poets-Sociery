@@ -1,0 +1,442 @@
+<!DOCTYPE html><html><head><title>Contacts - Door of Dreams</title>
+
+<style>
+
+    * {
+        box-sizing: border-box;
+    }
+
+
+
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+
+        background-image: url("BACKGROUND.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        background-color: black;
+
+        color: white;
+
+        font-family:
+            Georgia,
+            "Times New Roman",
+            serif;
+    }
+
+
+
+
+    .navigation {
+        text-align: center;
+
+        padding: 20px;
+
+        background-color:
+            rgba(255, 255, 255, 0.75);
+    }
+
+    .navigation a {
+        color: black;
+
+        text-decoration: none;
+
+        font-family:
+            "Times New Roman",
+            serif;
+
+        font-size: 17px;
+
+        font-weight: bold;
+    }
+
+    .navigation a:hover {
+        color: #8B0000;
+    }
+
+
+    hr {
+        border: none;
+
+        border-top:
+            1px solid
+            rgba(255, 255, 255, 0.5);
+    }
+
+
+
+
+    .title {
+        text-align: center;
+
+        margin-top: 45px;
+
+        margin-bottom: 35px;
+    }
+
+    .title h1 {
+        margin: 0;
+
+        font-family:
+            "Bookman Old Style",
+            Georgia,
+            serif;
+
+        font-size: 60px;
+
+        letter-spacing: 3px;
+
+        text-shadow:
+            2px 2px 5px black,
+            0 0 10px rgba(255,255,255,0.4);
+    }
+
+    .title p {
+        margin-top: 10px;
+
+        font-family:
+            "Times New Roman",
+            serif;
+
+        font-size: 19px;
+
+        font-style: italic;
+    }
+
+
+    /* =========================
+       CONTACT BOX
+    ========================= */
+
+    .contact-box {
+        width: 85%;
+
+        max-width: 750px;
+
+        margin: 0 auto 45px;
+
+        padding: 35px 30px;
+
+        background-color:
+            rgba(0, 0, 0, 0.70);
+
+        border:
+            1px solid
+            rgba(255, 255, 255, 0.5);
+
+        border-radius: 15px;
+
+        text-align: center;
+
+        box-shadow:
+            0 8px 20px
+            rgba(0, 0, 0, 0.55);
+    }
+
+
+    .contact-box h2 {
+        margin-top: 0;
+
+        font-family:
+            "Bookman Old Style",
+            Georgia,
+            serif;
+
+        font-size: 30px;
+    }
+
+
+    .contact-box > p {
+        font-size: 17px;
+
+        line-height: 1.6;
+
+        margin-bottom: 30px;
+    }
+
+
+
+
+    .contact-item {
+        margin: 25px 0;
+
+        padding: 20px;
+
+        background-color:
+            rgba(255, 255, 255, 0.10);
+
+        border-radius: 10px;
+
+        border:
+            1px solid
+            rgba(255, 255, 255, 0.25);
+    }
+
+
+    .contact-item h3 {
+        margin-top: 0;
+
+        font-family:
+            "Bookman Old Style",
+            Georgia,
+            serif;
+
+        font-size: 21px;
+    }
+
+
+    .contact-item p {
+        font-size: 17px;
+
+        margin-bottom: 0;
+    }
+
+
+    /* =========================
+       LINKS
+    ========================= */
+
+    .contact-item a {
+        color: #FFD6D6;
+
+        text-decoration: none;
+
+        font-weight: bold;
+    }
+
+    .contact-item a:hover {
+        color: white;
+
+        text-decoration: underline;
+    }
+
+
+
+
+    .map-button {
+        display: inline-block;
+
+        margin-top: 15px;
+
+        padding: 11px 20px;
+
+        background-color: white;
+
+        color: black !important;
+
+        border-radius: 7px;
+
+        font-family:
+            Georgia,
+            serif;
+
+        font-size: 15px;
+
+        font-weight: bold;
+
+        text-decoration: none !important;
+
+        transition:
+            background-color 0.2s ease,
+            color 0.2s ease,
+            transform 0.2s ease;
+    }
+
+    .map-button:hover {
+        background-color: #8B0000;
+
+        color: white !important;
+
+        transform: translateY(-2px);
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+        margin-top: 60px;
+
+        padding: 25px;
+
+        text-align: center;
+
+        background-color:
+            rgba(0, 0, 0, 0.70);
+
+        font-family:
+            "Times New Roman",
+            serif;
+
+        font-size: 14px;
+    }
+
+
+    /* =========================
+       MOBILE
+    ========================= */
+
+    @media (max-width: 600px) {
+
+        .navigation {
+            padding: 15px 5px;
+        }
+
+        .navigation a {
+            font-size: 14px;
+        }
+
+
+        .title {
+            margin-top: 30px;
+        }
+
+        .title h1 {
+            font-size: 42px;
+        }
+
+        .title p {
+            font-size: 16px;
+        }
+
+
+        .contact-box {
+            width: 90%;
+
+            padding: 25px 18px;
+        }
+
+
+        .contact-box h2 {
+            font-size: 25px;
+        }
+
+
+        .contact-box > p {
+            font-size: 15px;
+        }
+
+
+        .contact-item {
+            padding: 18px 12px;
+        }
+
+
+        .contact-item p {
+            font-size: 15px;
+
+            word-break: break-word;
+        }
+
+
+        footer {
+            margin-top: 40px;
+        }
+
+    }
+
+</style>
+
+</head><body><!-- =========================
+     NAVIGATION
+========================= --><div class="navigation"><a href="Home.html">Home</a>
+
+&nbsp; | &nbsp;
+
+<a href="More Poem.html">More Poems</a>
+
+&nbsp; | &nbsp;
+
+<a href="About Us.html">About Us</a>
+
+&nbsp; | &nbsp;
+
+<a href="Contacts.html">Contacts</a>
+
+</div><hr><!-- =========================
+     TITLE
+========================= --><div class="title"><h1>Door of Dreams</h1>
+
+<p>
+    We would love to hear from you.
+</p>
+
+</div><!-- =========================
+     CONTACT INFORMATION
+========================= --><div class="contact-box"><h2>Get in Touch With Us!</h2>
+
+<p>
+    Have a question, thought, or simply want to reach us?
+    You can find our contact information below.
+</p>
+
+
+<!-- EMAIL -->
+
+<div class="contact-item">
+
+    <h3>Email</h3>
+
+    <p>
+
+        <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=yanabelleb.21@gmail.com"
+            target="_blank"
+        >
+            yanabelleb.21@gmail.com
+        </a>
+
+    </p>
+
+</div>
+
+
+<!-- PHONE -->
+
+<div class="contact-item">
+
+    <h3>Contact Number</h3>
+
+    <p>
+
+        <a href="tel:+639708906493">
+            0970-890-6493
+        </a>
+
+    </p>
+
+</div>
+
+
+<!-- LOCATION -->
+
+<div class="contact-item">
+
+    <h3>Location</h3>
+
+    <p>
+        Panabo City, Davao del Norte, Philippines
+    </p>
+
+
+    <a
+        class="map-button"
+        href="https://www.google.com/maps/search/?api=1&query=Panabo+City%2C+Davao+del+Norte%2C+Philippines"
+        target="_blank"
+    >
+         View on Google Maps
+    </a>
+
+</div>
+
+</div>
+
+<footer>
+<p>carpe diem</p>
+</footer>
+</body></html>

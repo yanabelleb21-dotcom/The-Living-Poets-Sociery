@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>More Poems - The Living Poets Society</title>
+
+<style>
+
+body {
+    margin: 0;
+    background-image: url("BACKGROUND.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: black;
+    font-family: Arial, sans-serif;
+}
+
+.navigation {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.75);
+}
+
+.navigation a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: #8B0000;
+}
+
+.title {
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 60px;
+    color: #F5E6C8;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.description {
+    text-align: center;
+    font-size: 20px;
+    color: white;
+    margin: 25px 15px;
+    text-shadow: 1px 1px 3px black;
+}
+
+.poem-box {
+    width: 90%;
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 40px 20px;
+    background-color: rgba(0, 0, 0, 0.72);
+    border: 1px solid rgba(245, 230, 200, 0.55);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.65);
+    text-align: center;
+    color: white;
+}
+
+.poem-title {
+    font-family: "Bookman Old Style", Georgia, serif;
+    font-size: 54px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.poem-author {
+    color: #F5E6C8;
+    font-family: Garamond, Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 40px;
+}
+
+.poem {
+    font-family: "Times New Roman", serif;
+    font-size: 24px;
+    line-height: 2;
+}
+
+.f1 {
+    font-family: "Bookman Old Style";
+}
+
+.f2 {
+    font-family: Garamond;
+}
+
+.f3 {
+    font-family: Georgia;
+}
+
+.f4 {
+    font-family: "Courier New";
+}
+
+.f5 {
+    font-family: "Bodoni MT";
+}
+
+.f6 {
+    font-family: "Palatino Linotype";
+}
+
+.f7 {
+    font-family: "Lucida Handwriting";
+}
+
+.f8 {
+    font-family: "Brush Script MT";
+}
+
+.f9 {
+    font-family: "Monotype Corsiva";
+}
+
+.f10 {
+    font-family: "Times New Roman";
+}
+
+.r1 {
+    color: #9B4A48;
+    font-size: 42px;
+}
+
+.r2 {
+    color: #B56B55;
+    font-size: 31px;
+}
+
+.r3 {
+    color: #C79A62;
+    font-size: 39px;
+}
+
+.r4 {
+    color: #6E7653;
+    font-size: 31px;
+}
+
+.r5 {
+    color: #536878;
+    font-size: 38px;
+}
+
+.r6 {
+    color: #6B536E;
+    font-size: 32px;
+}
+
+.r7 {
+    color: #9B6B5A;
+    font-size: 36px;
+}
+
+.r8 {
+    color: #7A8060;
+    font-size: 34px;
+}
+
+.r9 {
+    color: #A8875A;
+    font-size: 30px;
+}
+
+.r10 {
+    color: #705B62;
+    font-size: 40px;
+}
+
+.pink1 {
+    color: #E8CFC4;
+}
+
+.pink2 {
+    color: #D8B9A7;
+}
+
+.pink3 {
+    color: #CBA18E;
+}
+
+.pink4 {
+    color: #B98B79;
+}
+
+.pink5 {
+    color: #A97464;
+}
+
+.gold1 {
+    color: #D9D4B8;
+}
+
+.gold2 {
+    color: #C4C6A7;
+}
+
+.gold3 {
+    color: #AEB294;
+}
+
+.gold4 {
+    color: #969E7D;
+}
+
+.gold5 {
+    color: #7D896B;
+}
+
+.blue1 {
+    color: #D4D5D0;
+}
+
+.blue2 {
+    color: #BFC6C5;
+}
+
+.blue3 {
+    color: #A8B5B8;
+}
+
+.blue4 {
+    color: #8E9FA5;
+}
+
+.blue5 {
+    color: #71858E;
+}
+
+.purple1 {
+    color: #D2C2C8;
+}
+
+.purple2 {
+    color: #BBA7B0;
+}
+
+.purple3 {
+    color: #A18A95;
+}
+
+.purple4 {
+    color: #88727F;
+}
+
+.purple5 {
+    color: #715D6B;
+}
+
+@media (max-width: 600px) {
+
+    .navigation {
+        padding: 15px 5px;
+    }
+
+    .navigation a {
+        font-size: 14px;
+    }
+
+    .title {
+        font-size: 40px;
+        margin-top: 35px;
+    }
+
+    .description {
+        font-size: 17px;
+    }
+
+    .poem-box {
+        width: 88%;
+        padding: 30px 10px;
+    }
+
+    .poem-title {
+        font-size: 36px;
+    }
+
+    .poem-author {
+        font-size: 18px;
+    }
+
+    .poem {
+        font-size: 18px;
+        line-height: 2;
+    }
+
+    .r1 {
+        font-size: 34px;
+    }
+
+    .r2 {
+        font-size: 25px;
+    }
+
+    .r3 {
+        font-size: 31px;
+    }
+
+    .r4 {
+        font-size: 25px;
+    }
+
+    .r5 {
+        font-size: 30px;
+    }
+
+    .r6 {
+        font-size: 26px;
+    }
+
+    .r7 {
+        font-size: 29px;
+    }
+
+    .r8 {
+        font-size: 27px;
+    }
+
+    .r9 {
+        font-size: 23px;
+    }
+
+    .r10 {
+        font-size: 32px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navigation">
+
+<a href="Home.html">Home</a> |
+<a href="More Poem.html">More Poems</a> |
+<a href="About Us.html">About Us</a> |
+<a href="Contacts.html">Contacts</a>
+
+</div>
+
+<hr>
+
+<h1 class="title">
+More Poems
+</h1>
+
+<div class="description">
+
+Discover another beautiful poem from the world of poetry.
+
+</div>
+
+<div class="poem-box">
+
+<h1 class="poem-title">
+
+<span style="color:#9B4A48;">She</span>
+<span style="color:#C79A62;">Walks</span>
+<span style="color:#E8D8B8;">in</span>
+<span style="color:#7D896B;">Beauty</span>
+
+</h1>
+
+<h2 class="poem-author">
+By Lord Byron
+</h2>
+
+<div class="poem">
+
+<span class="pink1">
+She walks in
+</span>
+
+<span class="f1 r1">B</span>
+<span class="f2 r2">e</span>
+<span class="f3 r3">a</span>
+<span class="f4 r4">u</span>
+<span class="f5 r5">t</span>
+<span class="f6 r6">y</span>,
+
+<br>
+
+<span class="pink2">
+like the night Of cloudless climes and starry
+</span>
+
+<span class="f7 r7">S</span>
+<span class="f8 r8">k</span>
+<span class="f9 r9">i</span>
+<span class="f10 r10">e</span>
+<span class="f1 r1">s</span>;
+
+<br>
+
+<span class="pink3">
+And all that's
+</span>
+
+<span class="f2 r2">B</span>
+<span class="f3 r3">e</span>
+<span class="f4 r4">s</span>
+<span class="f5 r5">t</span>
+
+<span class="pink3">
+of dark and bright Meet in her aspect and her eyes;
+</span>
+
+<br>
+
+<span class="pink4">
+And all that's best of dark and bright Meet in her aspect and her
+</span>
+
+<span class="f6 r6">E</span>
+<span class="f7 r7">y</span>
+<span class="f8 r8">e</span>
+<span class="f9 r9">s</span>;
+
+<br>
+
+<span class="pink5">
+Thus mellowed to that
+</span>
+
+<span class="f10 r10">T</span>
+<span class="f1 r1">e</span>
+<span class="f2 r2">n</span>
+<span class="f3 r3">d</span>
+<span class="f4 r4">e</span>
+<span class="f5 r5">r</span>
+
+<span class="pink5">
+light Which heaven to gaudy day denies.
+</span>
+
+<br><br><br>
+
+<span class="gold1">
+One shade the more, one ray the
+</span>
+
+<span class="f6 r6">L</span>
+<span class="f7 r7">e</span>
+<span class="f8 r8">s</span>
+<span class="f9 r9">s</span>,
+
+<br>
+
+<span class="gold2">
+Had half impaired the nameless
+</span>
+
+<span class="f10 r10">G</span>
+<span class="f1 r1">r</span>
+<span class="f2 r2">a</span>
+<span class="f3 r3">c</span>
+<span class="f4 r4">e</span>
+
+<span class="gold2">
+Which waves in every raven tress,
+</span>
+
+<br>
+
+<span class="gold3">
+Which waves in every
+</span>
+
+<span class="f5 r5">R</span>
+<span class="f6 r6">a</span>
+<span class="f7 r7">v</span>
+<span class="f8 r8">e</span>
+<span class="f9 r9">n</span>
+
+<span class="gold3">
+tress, Or softly lightens o'er her face;
+</span>
+
+<br>
+
+<span class="gold4">
+Or softly
+</span>
+
+<span class="f10 r10">L</span>
+<span class="f1 r1">i</span>
+<span class="f2 r2">g</span>
+<span class="f3 r3">h</span>
+<span class="f4 r4">t</span>
+<span class="f5 r5">e</span>
+<span class="f6 r6">n</span>
+<span class="f7 r7">s</span>
+
+<span class="gold4">
+o'er her face;
+</span>
+
+<br>
+
+<span class="gold5">
+Where thoughts
+</span>
+
+<span class="f8 r8">S</span>
+<span class="f9 r9">e</span>
+<span class="f10 r10">r</span>
+<span class="f1 r1">e</span>
+<span class="f2 r2">n</span>
+<span class="f3 r3">e</span>
+<span class="f4 r4">l</span>
+<span class="f5 r5">y</span>
+
+<span class="gold5">
+sweet express How pure, how dear their dwelling-place.
+</span>
+
+<br>
+
+<span class="gold1">
+How
+</span>
+
+<span class="f6 r6">P</span>
+<span class="f7 r7">u</span>
+<span class="f8 r8">r</span>
+<span class="f9 r9">e</span>,
+
+<span class="gold1">
+how dear their dwelling-place.
+</span>
+
+<br><br><br>
+
+<span class="blue1">
+And on that
+</span>
+
+<span class="f10 r10">C</span>
+<span class="f1 r1">h</span>
+<span class="f2 r2">e</span>
+<span class="f3 r3">e</span>
+<span class="f4 r4">k</span>,
+
+<span class="blue1">
+and o'er that brow,
+</span>
+
+<br>
+
+<span class="blue2">
+So soft, so calm, yet
+</span>
+
+<span class="f5 r5">E</span>
+<span class="f6 r6">l</span>
+<span class="f7 r7">o</span>
+<span class="f8 r8">q</span>
+<span class="f9 r9">u</span>
+<span class="f10 r10">e</span>
+<span class="f1 r1">n</span>
+<span class="f2 r2">t</span>,
+
+<br>
+
+<span class="blue3">
+The
+</span>
+
+<span class="f3 r3">S</span>
+<span class="f4 r4">m</span>
+<span class="f5 r5">i</span>
+<span class="f6 r6">l</span>
+<span class="f7 r7">e</span>
+<span class="f8 r8">s</span>
+
+<span class="blue3">
+that win, the tints that glow,
+</span>
+
+<br>
+
+<span class="blue4">
+But speak of days in
+</span>
+
+<span class="f9 r9">G</span>
+<span class="f10 r10">o</span>
+<span class="f1 r1">o</span>
+<span class="f2 r2">d</span>
+<span class="f3 r3">n</span>
+<span class="f4 r4">e</span>
+<span class="f5 r5">s</span>
+<span class="f6 r6">s</span>
+
+<span class="blue4">
+spent,
+</span>
+
+<br>
+
+<span class="blue5">
+A mind at
+</span>
+
+<span class="f7 r7">P</span>
+<span class="f8 r8">e</span>
+<span class="f9 r9">a</span>
+<span class="f10 r10">c</span>
+<span class="f1 r1">e</span>
+
+<span class="blue5">
+with all below,
+</span>
+
+<br>
+
+<span class="blue1">
+A heart whose
+</span>
+
+<span class="f2 r2">L</span>
+<span class="f3 r3">o</span>
+<span class="f4 r4">v</span>
+<span class="f5 r5">e</span>
+
+<span class="blue1">
+is innocent!
+</span>
+
+</div>
+
+</div>
+
+
+</body>
+
+</html>

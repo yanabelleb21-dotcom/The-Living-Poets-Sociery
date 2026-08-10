@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Door of Dreams</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image: url("BACKGROUND.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: black;
+
+    color: white;
+
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.navigation {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.75);
+}
+
+.navigation a {
+    color: black;
+    text-decoration: none;
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: #8B0000;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.title {
+    text-align: center;
+    margin-top: 45px;
+    margin-bottom: 35px;
+}
+
+.title h1 {
+    margin: 0;
+
+    font-family:
+        "Bookman Old Style",
+        Georgia,
+        serif;
+
+    font-size: 60px;
+    letter-spacing: 3px;
+
+    text-shadow:
+        2px 2px 5px black,
+        0 0 10px rgba(255,255,255,0.4);
+}
+
+.title p {
+    margin-top: 10px;
+
+    font-family:
+        "Times New Roman",
+        serif;
+
+    font-size: 19px;
+    font-style: italic;
+}
+
+.introduction {
+    width: 80%;
+    max-width: 850px;
+
+    margin: 0 auto 45px;
+
+    padding: 25px;
+
+    background-color:
+        rgba(0, 0, 0, 0.60);
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.5);
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow:
+        0 6px 18px
+        rgba(0, 0, 0, 0.45);
+}
+
+.introduction h2 {
+    margin-top: 0;
+
+    font-family:
+        "Bookman Old Style",
+        Georgia,
+        serif;
+
+    font-size: 30px;
+}
+
+.introduction p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.members {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: stretch;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+}
+
+.member-card {
+    width: 300px;
+
+    padding: 25px 20px;
+
+    background-color:
+        rgba(0, 0, 0, 0.72);
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.5);
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 20px
+        rgba(0, 0, 0, 0.55);
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.member-card:hover {
+    transform: translateY(-8px);
+
+    background-color:
+        rgba(0, 0, 0, 0.85);
+}
+
+.member-photo {
+    width: 210px;
+    height: 210px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 4px solid white;
+
+    margin-bottom: 15px;
+
+    background-color: #333;
+
+    box-shadow:
+        0 4px 12px
+        rgba(0, 0, 0, 0.6);
+}
+
+.member-card h2 {
+    margin: 8px 0 18px;
+
+    font-family:
+        "Bookman Old Style",
+        Georgia,
+        serif;
+
+    font-size: 22px;
+}
+
+.facebook {
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.facebook img {
+    width: 35px;
+    height: 35px;
+
+    display: block;
+
+    transition:
+        transform 0.2s ease;
+}
+
+.facebook img:hover {
+    transform: scale(1.15);
+}
+
+.address-button {
+    display: block;
+
+    margin: auto;
+
+    padding: 9px 18px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background-color: white;
+
+    color: black;
+
+    font-family: Georgia, serif;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.address-button:hover {
+    background-color: #8B0000;
+    color: white;
+}
+
+.address {
+    min-height: 25px;
+
+    margin-top: 15px;
+    margin-bottom: 0;
+
+    font-size: 15px;
+
+    color: white;
+
+    font-family:
+        "Times New Roman",
+        serif;
+}
+
+footer {
+    margin-top: 60px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    background-color:
+        rgba(0, 0, 0, 0.70);
+
+    font-family:
+        "Times New Roman",
+        serif;
+
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+
+    .navigation {
+        padding: 15px 5px;
+    }
+
+    .navigation a {
+        font-size: 14px;
+    }
+
+    .title {
+        margin-top: 30px;
+    }
+
+    .title h1 {
+        font-size: 42px;
+    }
+
+    .title p {
+        font-size: 16px;
+    }
+
+    .introduction {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .introduction h2 {
+        font-size: 25px;
+    }
+
+    .introduction p {
+        font-size: 15px;
+    }
+
+    .member-card {
+        width: 90%;
+        max-width: 340px;
+    }
+
+    .member-photo {
+        width: 210px;
+        height: 210px;
+    }
+
+    footer {
+        margin-top: 40px;
+    }
+
+}
+
+</style>
+
+<script>
+
+function showAddress(id, address) {
+
+    const addressElement = document.getElementById(id);
+
+    if (addressElement.textContent === "") {
+        addressElement.textContent = address;
+    } else {
+        addressElement.textContent = "";
+    }
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="navigation">
+
+<a href="Home.html">Home</a>
+
+&nbsp; | &nbsp;
+
+<a href="More Poem.html">More Poems</a>
+
+&nbsp; | &nbsp;
+
+<a href="About Us.html">About Us</a>
+
+&nbsp; | &nbsp;
+
+<a href="Contacts.html">Contacts</a>
+
+</div>
+
+<hr>
+
+<div class="title">
+
+<h1>
+Door of Dreams
+</h1>
+
+<p>
+Behind every poem is a dream waiting to be spoken.
+</p>
+
+</div>
+
+<div class="introduction">
+
+<h2>
+Welcome to Door of Dreams
+</h2>
+
+<p>
+Welcome to <b>Door of Dreams</b>, a space created
+to share poetry, imagination, thoughts, and the
+emotions that words sometimes struggle to express.
+Through poems and creative writing, we hope to open
+a door where ideas can wander freely and dreams can
+find their voice.
+</p>
+
+</div>
+
+<div class="members">
+
+<div class="member-card">
+
+<img
+src="JULIANA.png"
+alt="Juliana Belle B. Caguimbaga"
+class="member-photo"
+loading="lazy"
+>
+
+<h2>
+Juliana Belle B. Caguimbaga
+</h2>
+
+<a
+href="https://www.facebook.com/share/1JJub1gHGv/"
+target="_blank"
+rel="noopener noreferrer"
+class="facebook"
+>
+
+<img
+src="facebook.png"
+alt="Facebook"
+>
+
+</a>
+
+<button
+class="address-button"
+onclick="showAddress('address1', 'San Vicente')"
+>
+
+Show Address
+
+</button>
+
+<p
+id="address1"
+class="address"
+></p>
+
+</div>
+
+<div class="member-card">
+
+<img
+src="KYLENE.png"
+alt="Kylene P. Payot"
+class="member-photo"
+loading="lazy"
+>
+
+<h2>
+Kylene P. Payot
+</h2>
+
+<a
+href="https://www.facebook.com/share/1Brg78iHQL/"
+target="_blank"
+rel="noopener noreferrer"
+class="facebook"
+>
+
+<img
+src="facebook.png"
+alt="Facebook"
+>
+
+</a>
+
+<button
+class="address-button"
+onclick="showAddress('address2', 'Gavina')"
+>
+
+Show Address
+
+</button>
+
+<p
+id="address2"
+class="address"
+></p>
+
+</div>
+
+<div class="member-card">
+
+<img
+src="ATHENA.png"
+alt="Athena Jean S. Cangmaong"
+class="member-photo"
+loading="lazy"
+>
+
+<h2>
+Athena Jean S. Cangmaong
+</h2>
+
+<a
+href="https://www.facebook.com/share/1EaTZH3Eza/"
+target="_blank"
+rel="noopener noreferrer"
+class="facebook"
+>
+
+<img
+src="facebook.png"
+alt="Facebook"
+>
+
+</a>
+
+<button
+class="address-button"
+onclick="showAddress('address3', 'Cagangohan')"
+>
+
+Show Address
+
+</button>
+
+<p
+id="address3"
+class="address"
+></p>
+
+</div>
+
+</div>
+
+<footer>
+<p>carpe diem</p>
+</footer>
+
+</body>
+
+</html>
